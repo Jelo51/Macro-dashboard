@@ -2,7 +2,7 @@
 
 > Analyse comparative d'indicateurs macroéconomiques mondiaux — projet personnel issu d'un cours de macroéconomie.
 
-**[→ Voir la démo en ligne](https://macro-dashboard-lois.vercel.app)**
+**[→ Voir la démo en ligne](https://macro-dashboard-virid.vercel.app/)**
 
 ---
 
@@ -35,7 +35,7 @@ Lors de mon cours de macroéconomie à l'ESGI, j'ai voulu aller au-delà des sup
 ## Installation
 
 ```bash
-git clone https://github.com/LoisJeremieMounkala/macro-dashboard
+git clone https://github.com/Jelo51/Macro-dashboard.git
 cd macro-dashboard
 npm install
 npm run dev
