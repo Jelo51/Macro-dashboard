@@ -8,7 +8,7 @@
 
 ## Contexte
 
-Lors de mon cours de macroéconomie à l'ESGI, j'ai voulu aller au-delà des supports théoriques en construisant une analyse comparative sur données réelles. L'objectif était de visualiser comment les grandes crises — bulle internet (2001), subprimes (2008), pandémie Covid (2020) — se sont répercutées différemment selon les pays, et d'identifier les trajectoires structurelles qui en résultent.
+Lors d' un cours de macroéconomie, j'ai voulu aller au-delà des supports théoriques en construisant une analyse comparative sur données réelles. L'objectif était de visualiser comment les grandes crises — bulle internet (2001), subprimes (2008), pandémie Covid (2020) — se sont répercutées différemment selon les pays, et d'identifier les trajectoires structurelles qui en résultent.
 
 ## Données
 

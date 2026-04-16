@@ -238,7 +238,7 @@ export default function App() {
         <div>
           <p className={s.contextTitle}>Contexte de l'étude</p>
           <p className={s.contextBody}>
-            Dans le cadre de mon cours de macroéconomie à l'ESGI (2024), j'ai voulu dépasser les supports théoriques en construisant une analyse comparative sur données réelles.
+            Dans le cadre d'un cours de macroéconomie, j'ai voulu dépasser les supports théoriques en construisant une analyse comparative sur données réelles.
             L'objectif : visualiser comment les grandes crises — bulle internet (2001), crise des subprimes (2008), pandémie Covid (2020) — se sont répercutées différemment selon les pays,
             et identifier les trajectoires structurelles qui en résultent. Les données proviennent du <strong>World Development Indicators</strong> (Banque Mondiale) et du <strong>FMI</strong>.
           </p>
