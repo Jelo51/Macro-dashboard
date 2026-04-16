@@ -1,6 +1,6 @@
-# 📊 Macro Dashboard
+# Macro Dashboard
 
-> Analyse comparative d'indicateurs macroéconomiques mondiaux — projet personnel issu d'un cours de macroéconomie à l'ESGI (2024).
+> Analyse comparative d'indicateurs macroéconomiques mondiaux — projet personnel issu d'un cours de macroéconomie.
 
 **[→ Voir la démo en ligne](https://macro-dashboard-lois.vercel.app)**
 
